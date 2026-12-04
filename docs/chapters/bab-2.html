@@ -208,7 +208,7 @@ window.Quarto = {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/bab-3.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Bab3</span></span></a>
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Uji z dan Uji t</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -227,9 +227,7 @@ window.Quarto = {
     <h2 id="toc-title">Daftar Isi</h2>
    
   <ul>
-  <li><a href="#tujuan-pembelajaran" id="toc-tujuan-pembelajaran" class="nav-link active" data-scroll-target="#tujuan-pembelajaran"><span class="header-section-number">2.1</span> Tujuan Pembelajaran</a></li>
-  <li><a href="#peta-alur-belajar" id="toc-peta-alur-belajar" class="nav-link" data-scroll-target="#peta-alur-belajar"><span class="header-section-number">2.2</span> Peta Alur Belajar</a></li>
-  <li><a href="#logika-uji-hipotesis" id="toc-logika-uji-hipotesis" class="nav-link" data-scroll-target="#logika-uji-hipotesis"><span class="header-section-number">3</span> Logika Uji Hipotesis</a>
+  <li><a href="#logika-uji-hipotesis" id="toc-logika-uji-hipotesis" class="nav-link active" data-scroll-target="#logika-uji-hipotesis"><span class="header-section-number">3</span> Logika Uji Hipotesis</a>
   <ul class="collapse">
   <li><a href="#ilustrasi-apakah-mesin-pengisi-masih-tepat" id="toc-ilustrasi-apakah-mesin-pengisi-masih-tepat" class="nav-link" data-scroll-target="#ilustrasi-apakah-mesin-pengisi-masih-tepat"><span class="header-section-number">3.1</span> Ilustrasi: Apakah Mesin Pengisi Masih Tepat?</a></li>
   <li><a href="#merumuskan-hipotesis" id="toc-merumuskan-hipotesis" class="nav-link" data-scroll-target="#merumuskan-hipotesis"><span class="header-section-number">3.2</span> Merumuskan Hipotesis</a>
@@ -316,84 +314,6 @@ window.Quarto = {
 </header>
 
 
-<section id="tujuan-pembelajaran" class="level2" data-number="2.1">
-<h2 data-number="2.1" class="anchored" data-anchor-id="tujuan-pembelajaran"><span class="header-section-number">2.1</span> Tujuan Pembelajaran</h2>
-<p>Setelah menyelesaikan praktikum ini, mahasiswa mampu:</p>
-<ol type="1">
-<li>Merumuskan hipotesis nol (<span class="math inline">\(H_0\)</span>) dan hipotesis alternatif (<span class="math inline">\(H_1\)</span>), baik dua arah maupun satu arah.</li>
-<li>Menjelaskan tingkat signifikansi (<span class="math inline">\(\alpha\)</span>), statistik uji, nilai kritis, dan daerah penolakan.</li>
-<li>Menghitung dan menafsirkan <em>p-value</em> dengan benar.</li>
-<li>Mengambil keputusan (tolak <span class="math inline">\(H_0\)</span> atau gagal menolak <span class="math inline">\(H_0\)</span>) dan menuliskan kesimpulan dalam konteks.</li>
-<li>Menjelaskan kesalahan Tipe I dan Tipe II, <em>power</em>, serta faktor yang memengaruhinya melalui simulasi.</li>
-<li>Membedakan signifikansi statistik dan signifikansi praktis, serta mengenali penyalahgunaan <em>p-value</em>.</li>
-</ol>
-</section>
-<section id="peta-alur-belajar" class="level2" data-number="2.2">
-<h2 data-number="2.2" class="anchored" data-anchor-id="peta-alur-belajar"><span class="header-section-number">2.2</span> Peta Alur Belajar</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th style="text-align: left;">Tahap</th>
-<th style="text-align: left;">Bagian</th>
-<th style="text-align: left;">Fokus</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">1</td>
-<td style="text-align: left;">Logika Uji Hipotesis</td>
-<td style="text-align: left;">Analogi pengadilan; “seberapa mengejutkan?”</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">2</td>
-<td style="text-align: left;">Merumuskan Hipotesis</td>
-<td style="text-align: left;"><span class="math inline">\(H_0\)</span>, <span class="math inline">\(H_1\)</span>; dua arah dan satu arah</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">3</td>
-<td style="text-align: left;">Komponen Uji</td>
-<td style="text-align: left;"><span class="math inline">\(\alpha\)</span>, statistik uji, nilai kritis, <em>p-value</em></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">4</td>
-<td style="text-align: left;">Prosedur Lima Langkah</td>
-<td style="text-align: left;">Contoh lengkap dua arah dan satu arah</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">5</td>
-<td style="text-align: left;">Hubungan dengan CI</td>
-<td style="text-align: left;">Uji dua arah vs selang kepercayaan</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">6</td>
-<td style="text-align: left;">Kesalahan Tipe I dan II</td>
-<td style="text-align: left;">Simulasi <span class="math inline">\(\alpha\)</span>, <span class="math inline">\(\beta\)</span>, dan <em>power</em></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">7</td>
-<td style="text-align: left;">Menafsirkan dengan Bijak</td>
-<td style="text-align: left;">Signifikansi praktis; miskonsepsi; <em>p-hacking</em></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">8–9</td>
-<td style="text-align: left;">Studi Kasus &amp; Latihan Mandiri</td>
-<td style="text-align: left;">Pemantauan kepatuhan baku mutu</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">10–12</td>
-<td style="text-align: left;">Referensi Praktis</td>
-<td style="text-align: left;">Kesalahan umum, cheat sheet R, glosarium</td>
-</tr>
-</tbody>
-</table>
-<p>Praktikum ini hanya menggunakan <strong>base R</strong> (tidak memerlukan instalasi paket tambahan).</p>
-<hr>
-</section>
 <section id="logika-uji-hipotesis" class="level1" data-number="3">
 <h1 data-number="3"><span class="header-section-number">3</span> Logika Uji Hipotesis</h1>
 <table class="caption-top table">
@@ -2495,8 +2415,8 @@ document.querySelectorAll('a[href^="http://"], a[href^="https://"]').forEach((li
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../chapters/bab-3.html" class="pagination-link" aria-label="Bab3">
-        <span class="nav-page-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Bab3</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../chapters/bab-3.html" class="pagination-link" aria-label="Uji z dan Uji t">
+        <span class="nav-page-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Uji z dan Uji t</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

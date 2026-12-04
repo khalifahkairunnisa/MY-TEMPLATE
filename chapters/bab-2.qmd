@@ -1,34 +1,5 @@
 # Distribusi Sampling
 
-## Tujuan Pembelajaran
-
-Setelah menyelesaikan praktikum ini, mahasiswa mampu:
-
-1. Merumuskan hipotesis nol ($H_0$) dan hipotesis alternatif ($H_1$), baik dua arah maupun satu arah.
-2. Menjelaskan tingkat signifikansi ($\alpha$), statistik uji, nilai kritis, dan daerah penolakan.
-3. Menghitung dan menafsirkan *p-value* dengan benar.
-4. Mengambil keputusan (tolak $H_0$ atau gagal menolak $H_0$) dan menuliskan kesimpulan dalam konteks.
-5. Menjelaskan kesalahan Tipe I dan Tipe II, *power*, serta faktor yang memengaruhinya melalui simulasi.
-6. Membedakan signifikansi statistik dan signifikansi praktis, serta mengenali penyalahgunaan *p-value*.
-
-## Peta Alur Belajar
-
-| Tahap | Bagian | Fokus |
-|:--|:--|:--|
-| 1 | Logika Uji Hipotesis | Analogi pengadilan; "seberapa mengejutkan?" |
-| 2 | Merumuskan Hipotesis | $H_0$, $H_1$; dua arah dan satu arah |
-| 3 | Komponen Uji | $\alpha$, statistik uji, nilai kritis, *p-value* |
-| 4 | Prosedur Lima Langkah | Contoh lengkap dua arah dan satu arah |
-| 5 | Hubungan dengan CI | Uji dua arah vs selang kepercayaan |
-| 6 | Kesalahan Tipe I dan II | Simulasi $\alpha$, $\beta$, dan *power* |
-| 7 | Menafsirkan dengan Bijak | Signifikansi praktis; miskonsepsi; *p-hacking* |
-| 8–9 | Studi Kasus & Latihan Mandiri | Pemantauan kepatuhan baku mutu |
-| 10–12 | Referensi Praktis | Kesalahan umum, cheat sheet R, glosarium |
-
-Praktikum ini hanya menggunakan **base R** (tidak memerlukan instalasi paket tambahan).
-
----
-
 # Logika Uji Hipotesis
 
 | Pengadilan | Uji Hipotesis |
